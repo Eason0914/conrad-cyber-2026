@@ -1,143 +1,870 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>[Project Name] — Conrad Challenge Cyber-Technology &amp; Security</title>
-    <meta
-      name="description"
-      content="Conrad Challenge China 2026-27 Cyber-Technology & Security innovation product webpage."
-    />
-  </head>
-  <body>
-    <header class="nav">
-      <div class="container nav-inner">
-        <a href="#" class="brand">
-          <span class="brand-dot"></span>
-          <span>[Project Name]</span>
-        </a>
-        <nav class="nav-links">
-          <a href="#problem">Problem</a>
-          <a href="#solution">Solution</a>
-          <a href="#demo">Live Demo</a>
-          <a href="#impact">Impact</a>
-          <a href="#team">Team</a>
-        </nav>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextTurn Studio — Start with art. Build a new relationship. | Conrad Challenge 2026–27</title>
+  <meta
+    name="description"
+    content="NextTurn Studio helps primary-school migrant children in Shanghai community centers build friendships across staggered schedules through safe, layered art-and-sound relays."
+  />
+  <meta property="og:title" content="NextTurn Studio — Start with art. Build a new relationship." />
+  <meta
+    property="og:description"
+    content="Conrad Challenge China 2026–27 · Cyber-Technology & Security Category. Safe asynchronous art & sound relays for migrant children in Shanghai community centers."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/bridge-complete.jpg" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23FAF6EF'/%3E%3Cpath d='M8 10h11a5 5 0 0 1 5 5v11H13a5 5 0 0 1-5-5V10z' fill='%23356D92' fill-opacity='.22' stroke='%23356D92' stroke-width='2'/%3E%3Cpath d='M13 13h11a5 5 0 0 1 5 5v10H18a5 5 0 0 1-5-5V13z' fill='%23C65A32' fill-opacity='.22' stroke='%23C65A32' stroke-width='2'/%3E%3Cpath d='M16 20c2.5-2.5 5.5-2.5 8 0' fill='none' stroke='%2323201C' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M21.5 17.5L24.5 20l-2.5 2.5' fill='none' stroke='%2323201C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top-nav">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="NextTurn Studio Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <path d="M5 8.5h13a4.5 4.5 0 0 1 4.5 4.5v13H9.5A4.5 4.5 0 0 1 5 21.5v-13Z" fill="#356D92" fill-opacity="0.18" stroke="#356D92" stroke-width="1.8" />
+            <path d="M13.5 12h13a4.5 4.5 0 0 1 4.5 4.5v11H18a4.5 4.5 0 0 1-4.5-4.5V12Z" fill="#C65A32" fill-opacity="0.16" stroke="#C65A32" stroke-width="1.8" />
+            <path d="M16 20.5c2.6-2.8 6.2-2.8 8.8 0" stroke="#23201C" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M22.2 17.8l2.8 2.7-2.8 2.6" stroke="#23201C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">NextTurn Studio</span>
+          <span class="brand-sub" data-i18n="brand.sub">Shanghai Migrant Children Peer Project</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#problem" class="nav-link" data-i18n="nav.problem">Problem</a>
+        <a href="#how-it-works" class="nav-link" data-i18n="nav.walkthrough">Relay Demo</a>
+        <a href="#tech-safety" class="nav-link" data-i18n="nav.safety">Tech &amp; Safety</a>
+        <a href="#validation" class="nav-link" data-i18n="nav.validation">Validation &amp; Model</a>
+        <a href="#lean-canvas" class="nav-link" data-i18n="nav.canvas">Lean Canvas</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" id="lang-btn-zh" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+          <button type="button" id="lang-btn-en" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
-    </header>
+    </div>
 
-    <main>
-      <section class="hero container">
-        <div class="badge">Conrad Challenge 2026–27 · Cyber-Technology &amp; Security</div>
-        <h1>Protecting Digital Trust with <span class="accent">[Your Core Innovation]</span></h1>
-        <p class="subtitle">
-          One-sentence unique value proposition explaining who you protect, what threat you stop,
-          and why your technical approach is faster, safer, and more practical.
-        </p>
-        <div class="cta-row">
-          <a href="#demo" class="btn btn-primary">Try Interactive Demo</a>
-          <a href="#solution" class="btn btn-secondary">How It Works</a>
-        </div>
-      </section>
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#problem" class="mobile-nav-link" data-i18n="nav.problem">Problem</a>
+        <a href="#how-it-works" class="mobile-nav-link" data-i18n="nav.walkthrough">Relay Demo</a>
+        <a href="#tech-safety" class="mobile-nav-link" data-i18n="nav.safety">Tech &amp; Safety</a>
+        <a href="#validation" class="mobile-nav-link" data-i18n="nav.validation">Validation &amp; Model</a>
+        <a href="#lean-canvas" class="mobile-nav-link" data-i18n="nav.canvas">Lean Canvas</a>
+      </div>
+    </div>
+  </header>
 
-      <section id="problem" class="section container">
-        <h2>The Problem</h2>
-        <div class="grid-3">
-          <article class="card">
-            <div class="stat">[Stat #1]</div>
-            <h3>Human Impact</h3>
-            <p>Describe the real person affected and the concrete loss or risk they face today.</p>
-          </article>
-          <article class="card">
-            <div class="stat">[Stat #2]</div>
-            <h3>Why Existing Tools Fail</h3>
-            <p>Explain latency, cost, privacy, or usability gaps in current security products.</p>
-          </article>
-          <article class="card">
-            <div class="stat">[Stat #3]</div>
-            <h3>Why Now</h3>
-            <p>Highlight the emerging threat trend (e.g., AI-generated attacks, IoT growth, etc.).</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="solution" class="section container">
-        <h2>Our Solution</h2>
-        <div class="grid-3">
-          <article class="card">
-            <h3>1. Detect / Verify</h3>
-            <p>Explain your core detection, encryption, or verification mechanism clearly.</p>
-          </article>
-          <article class="card">
-            <h3>2. Privacy-First Design</h3>
-            <p>Describe how sensitive user data stays protected (e.g., on-device / zero-knowledge).</p>
-          </article>
-          <article class="card">
-            <h3>3. Seamless Deployment</h3>
-            <p>Show how target users adopt it with minimal friction and clear unit economics.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="demo" class="section container">
-        <h2>Interactive Prototype Demo</h2>
-        <div class="demo-box">
-          <p class="demo-hint">
-            Replace this sandbox with your real Cyber-Technology &amp; Security interactive demo so
-            Conrad judges can test your proof-of-concept directly in the browser.
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Conrad Challenge China 2026–27 · Cyber-Technology &amp; Security</span>
           </p>
-          <div class="demo-controls">
-            <input
-              id="demo-input"
-              type="text"
-              placeholder="Enter sample input (e.g., suspicious URL, prompt, or message)..."
-            />
-            <button id="demo-run" class="btn btn-primary" type="button">Analyze</button>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.titleLine1">Start with art. </span>
+            <span class="hero-emphasis" data-i18n="hero.titleLine2">Build a new relationship.</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Designed for early-primary children from migrant families attending Shanghai community centers. Even when kids visit on different days, a safe layered art-and-sound relay lets two unfamiliar peers co-create—and freely choose whether to keep getting to know each other.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#how-it-works" class="btn btn-primary" id="hero-cta-demo" data-i18n="hero.ctaPrimary">
+              Explore 4-Step Relay Demo
+            </a>
+            <a href="#lean-canvas" class="btn btn-secondary" id="hero-cta-canvas" data-i18n="hero.ctaSecondary">
+              Read the Lean Canvas
+            </a>
           </div>
-          <pre id="demo-output" class="demo-output">Ready — enter a sample input and click Analyze.</pre>
+
+          <dl class="hero-facts">
+            <div class="hero-fact">
+              <dt data-i18n="hero.fact1Label">Audience</dt>
+              <dd data-i18n="hero.fact1Value">Early-primary migrant children in Shanghai centers</dd>
+            </div>
+            <div class="hero-fact">
+              <dt data-i18n="hero.fact2Label">Origin</dt>
+              <dd data-i18n="hero.fact2Value">Grounded in Stepping Stones volunteer experience</dd>
+            </div>
+            <div class="hero-fact">
+              <dt data-i18n="hero.fact3Label">Core Mechanism</dt>
+              <dd data-i18n="hero.fact3Value">Schedule Match · Layered Art &amp; Sound · Double Opt-in</dd>
+            </div>
+          </dl>
         </div>
-      </section>
 
-      <section id="impact" class="section container">
-        <h2>Market &amp; Business Viability</h2>
-        <div class="grid-2">
-          <article class="card">
-            <h3>Target Customers &amp; GTM</h3>
-            <p>Who pays, how you reach early adopters, and your pilot validation plan.</p>
+        <div class="hero-visual">
+          <figure class="sketchbook-frame">
+            <div class="sketchbook-top-bar">
+              <span class="sketch-tag sketch-tag--a" data-i18n="hero.sketchTagA">Layer A · Bridge &amp; Water</span>
+              <span class="sketch-plus" aria-hidden="true">+</span>
+              <span class="sketch-tag sketch-tag--b" data-i18n="hero.sketchTagB">Layer B · Shop &amp; Doorbell</span>
+            </div>
+            <div class="sketchbook-image-wrap">
+              <img
+                src="./assets/bridge-complete.jpg"
+                alt="Hand-painted neighborhood canal bridge drawn by Child A with a corner shop and brass doorbell added by Child B"
+                width="1152"
+                height="864"
+                class="sketchbook-img"
+              />
+            </div>
+            <figcaption class="sketchbook-caption">
+              <div class="caption-text">
+                <strong data-i18n="hero.captionTitle">Sample Theme: “Sound of Our Street”</strong>
+                <span data-i18n="hero.captionSub">Co-created across staggered visits on one layered sketchbook canvas</span>
+              </div>
+              <div class="caption-audio-group">
+                <button
+                  type="button"
+                  id="hero-play-water"
+                  class="sound-chip sound-chip--river"
+                  data-sound="water"
+                >
+                  <span class="sound-icon" aria-hidden="true">♪</span>
+                  <span data-i18n="audio.waterShort">Water</span>
+                </button>
+                <button
+                  type="button"
+                  id="hero-play-doorbell"
+                  class="sound-chip sound-chip--terracotta"
+                  data-sound="doorbell"
+                >
+                  <span class="sound-icon" aria-hidden="true">♪</span>
+                  <span data-i18n="audio.doorbellShort">Doorbell</span>
+                </button>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Problem & Background -->
+    <section class="section section--alt" id="problem">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="problem.kicker">01 · Background &amp; Real-World Gap</p>
+          <h2 class="section-title" data-i18n="problem.title">When children want to make friends, staggered schedules get in the way</h2>
+          <p class="section-intro" data-i18n="problem.intro">
+            Born from our team’s volunteer work with Stepping Stones in Shanghai community centers, NextTurn Studio addresses two quiet barriers that repeatedly interrupt peer connection during after-school programs.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="paper-card problem-card reveal">
+            <span class="card-index">01</span>
+            <h3 class="card-title" data-i18n="problem.card1Title">Hard to break the ice on a first visit</h3>
+            <p class="card-body" data-i18n="problem.card1Body">
+              When migrant children walk into a community center for the first time, peers are often already playing in groups. Without a low-pressure shared activity, young students hesitate to step in and say hello.
+            </p>
           </article>
-          <article class="card">
-            <h3>Pricing &amp; Sustainability</h3>
-            <p>Transparent pricing model, unit cost, and path to sustainable deployment.</p>
+
+          <article class="paper-card problem-card reveal">
+            <span class="card-index">02</span>
+            <h3 class="card-title" data-i18n="problem.card2Title">Staggered attendance breaks early momentum</h3>
+            <p class="card-body" data-i18n="problem.card2Body">
+              Even after two kids greet each other once, family routines mean they often attend on different days—such as Saturday versus Thursday. Without an asynchronous bridge, fragile early interest fades before friendship can grow.
+            </p>
           </article>
         </div>
-      </section>
 
-      <section id="team" class="section container">
-        <h2>Our Team</h2>
-        <div class="grid-3">
-          <article class="card">
-            <h3>[Member 1]</h3>
-            <p class="role">Technical Lead</p>
-            <p>Short bio highlighting relevant STEM &amp; cybersecurity skills.</p>
+        <!-- Visual Staggered Schedule Strip -->
+        <div class="schedule-bridge reveal" aria-label="Asynchronous staggered schedule diagram">
+          <div class="schedule-bridge-head">
+            <h3 data-i18n="problem.timelineTitle">How staggered visits become an asynchronous creative relay</h3>
+            <p data-i18n="problem.timelineSub">Two children never need to attend on the same day to exchange creative ideas.</p>
+          </div>
+          <ol class="schedule-track">
+            <li class="track-node track-node--a">
+              <span class="track-day" data-i18n="problem.day1">Tue · Child A Visits</span>
+              <strong data-i18n="problem.step1Title">Start &amp; publish a half-story</strong>
+              <p data-i18n="problem.step1Desc">Draws a bridge, adds a water sound, and posts a prompt to the group lobby.</p>
+            </li>
+            <li class="track-node track-node--b">
+              <span class="track-day" data-i18n="problem.day2">Thu · Child B Visits</span>
+              <strong data-i18n="problem.step2Title">Matched &amp; continued</strong>
+              <p data-i18n="problem.step2Desc">Recommended to Thursday attendee B, who draws a corner shop, adds a doorbell, and returns it.</p>
+            </li>
+            <li class="track-node track-node--a">
+              <span class="track-day" data-i18n="problem.day3">Sat · Child A Returns</span>
+              <strong data-i18n="problem.step3Title">Inspect new layer &amp; react</strong>
+              <p data-i18n="problem.step3Desc">Plays the isolated doorbell, sees the highlighted shop, sends an icon reaction, and votes to continue.</p>
+            </li>
+            <li class="track-node track-node--both">
+              <span class="track-day" data-i18n="problem.day4">Next Shared Day · Offline</span>
+              <strong data-i18n="problem.step4Title">From shared piece to real friendship</strong>
+              <p data-i18n="problem.step4Desc">Mutual opt-in unlocks a sequel; when both attend together, volunteers invite them to share a table.</p>
+            </li>
+          </ol>
+        </div>
+
+        <blockquote class="hypothesis-banner reveal">
+          <span class="hypothesis-label" data-i18n="problem.hypothesisLabel">Core Research Question</span>
+          <p data-i18n="problem.hypothesisText">
+            We aim to test whether a single art-and-sound relay helps children meet a new peer—and later choose to chat, play, or collaborate with that same partner in person.
+          </p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive 4-Step Relay Walkthrough -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="walkthrough.kicker">02 · Interactive Product Walkthrough</p>
+          <h2 class="section-title" data-i18n="walkthrough.title">How a child completes one relay: “Sound of Our Street”</h2>
+          <p class="section-intro" data-i18n="walkthrough.intro">
+            Walk through our Conrad preliminary three-account demo script (Accounts A, B, and C): publishing an opening, schedule-aware lobby ranking with concurrency locking, layered playback, and mutual opt-in.
+          </p>
+        </div>
+
+        <!-- Stepper Tabs -->
+        <div class="relay-stepper" role="tablist" aria-label="Relay workflow steps">
+          <button type="button" class="step-tab is-active" role="tab" id="tab-step-1" aria-selected="true" aria-controls="panel-step-1" data-step="1">
+            <span class="step-num">01</span>
+            <span class="step-label" data-i18n="walkthrough.tab1">A Leaves Opening</span>
+          </button>
+          <button type="button" class="step-tab" role="tab" id="tab-step-2" aria-selected="false" aria-controls="panel-step-2" data-step="2">
+            <span class="step-num">02</span>
+            <span class="step-label" data-i18n="walkthrough.tab2">Lobby &amp; Lock</span>
+          </button>
+          <button type="button" class="step-tab" role="tab" id="tab-step-3" aria-selected="false" aria-controls="panel-step-3" data-step="3">
+            <span class="step-num">03</span>
+            <span class="step-label" data-i18n="walkthrough.tab3">Layered Return</span>
+          </button>
+          <button type="button" class="step-tab" role="tab" id="tab-step-4" aria-selected="false" aria-controls="panel-step-4" data-step="4">
+            <span class="step-num">04</span>
+            <span class="step-label" data-i18n="walkthrough.tab4">Mutual Opt-In</span>
+          </button>
+        </div>
+
+        <!-- Stage Container -->
+        <div class="relay-stage">
+          <!-- Step 1 Panel -->
+          <div class="relay-panel is-active" role="tabpanel" id="panel-step-1" aria-labelledby="tab-step-1" data-panel="1">
+            <div class="panel-grid">
+              <div class="panel-canvas-col">
+                <div class="artwork-card">
+                  <div class="artwork-stage artwork-stage--step1">
+                    <img
+                      src="./assets/bridge-layer-a.jpg"
+                      alt="Child A's bridge sketch on the left with blank paper waiting on the right"
+                      width="1152"
+                      height="864"
+                    />
+                    <div class="open-space-callout">
+                      <span class="callout-badge" data-i18n="walkthrough.step1OpenBadge">Open Relay Space</span>
+                      <p data-i18n="walkthrough.step1Prompt">“What could be on the other side of the bridge?”</p>
+                    </div>
+                  </div>
+                  <div class="artwork-toolbar">
+                    <button type="button" id="step1-play-water" class="audio-play-btn audio-play-btn--river" data-sound="water">
+                      <span class="play-glyph" aria-hidden="true">▶</span>
+                      <span data-i18n="walkthrough.step1AudioBtn">Preview Child A’s preset sound: Gentle Canal Water</span>
+                    </button>
+                    <span class="meta-pill" data-i18n="walkthrough.step1LayerTag">Layer 1 · Original safely archived</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="panel-info-col">
+                <span class="role-badge role-badge--a" data-i18n="walkthrough.step1Role">Account A · Codename “Brook #04”</span>
+                <h3 class="panel-title" data-i18n="walkthrough.step1Title">Draw half the story and leave a welcoming prompt</h3>
+                <p class="panel-desc" data-i18n="walkthrough.step1Desc">
+                  Using a center’s existing browser on a tablet or computer, Child A sketches an arched stone bridge, picks a preset water sound, attaches the prompt “What could be on the other side of the bridge?”, and posts to their group lobby.
+                </p>
+                <ul class="detail-list">
+                  <li>
+                    <strong data-i18n="walkthrough.step1Point1Title">Low-pressure opening:</strong>
+                    <span data-i18n="walkthrough.step1Point1Body">Leaving open space on the canvas naturally invites a peer to imagine what comes next.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="walkthrough.step1Point2Title">Preset sound library:</strong>
+                    <span data-i18n="walkthrough.step1Point2Body">Version 1 uses curated preset sounds instead of open microphone recording—protecting voice privacy while making scenes vivid.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="walkthrough.step1Point3Title">Intact original layer:</strong>
+                    <span data-i18n="walkthrough.step1Point3Body">Child A’s strokes and sound live on an immutable base layer that later edits can never overwrite.</span>
+                  </li>
+                </ul>
+                <div class="panel-nav-row">
+                  <button type="button" class="btn btn-text-next" data-goto-step="2" data-i18n="walkthrough.nextTo2">Next: Explore Lobby Ranking &amp; Lock →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2 Panel -->
+          <div class="relay-panel" role="tabpanel" id="panel-step-2" aria-labelledby="tab-step-2" data-panel="2" hidden>
+            <div class="panel-grid panel-grid--lobby">
+              <div class="panel-canvas-col">
+                <div class="lobby-sim">
+                  <div class="lobby-controls">
+                    <div class="control-group">
+                      <span class="control-label" data-i18n="walkthrough.lobbySortLabel">Ranking Comparison</span>
+                      <div class="segmented-control" role="group" aria-label="Lobby sort mode">
+                        <button type="button" id="sort-smart-btn" class="seg-btn is-active" data-sort="smart" aria-pressed="true" data-i18n="walkthrough.sortSmart">Interest + Return Time</button>
+                        <button type="button" id="sort-time-btn" class="seg-btn" data-sort="time" aria-pressed="false" data-i18n="walkthrough.sortTime">Publish Time Only</button>
+                      </div>
+                    </div>
+
+                    <div class="control-group">
+                      <span class="control-label" data-i18n="walkthrough.lobbyViewerLabel">3-Account Perspective</span>
+                      <div class="segmented-control" role="group" aria-label="Simulated account viewer">
+                        <button type="button" id="viewer-b-btn" class="seg-btn is-active" data-viewer="b" aria-pressed="true" data-i18n="walkthrough.viewerB">Account B (Thu · Active)</button>
+                        <button type="button" id="viewer-c-btn" class="seg-btn" data-viewer="c" aria-pressed="false" data-i18n="walkthrough.viewerC">Account C (Lobby View)</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="lobby-cards" id="lobby-cards-container"></div>
+
+                  <p class="lobby-privacy-note" data-i18n="walkthrough.lobbyPrivacyNote">
+                    Privacy boundary: staff attendance schedules power the “estimated return time” ranker internally, while child-facing lobby cards never expose exact attendance dates or real names.
+                  </p>
+                </div>
+              </div>
+
+              <div class="panel-info-col">
+                <span class="role-badge role-badge--b" id="step2-role-badge" data-i18n="walkthrough.step2RoleB">Account B · Codename “Tangerine #11” (Active Draft)</span>
+                <h3 class="panel-title" data-i18n="walkthrough.step2Title">Staggered schedule matching + temporary reservation lock</h3>
+                <p class="panel-desc" data-i18n="walkthrough.step2Desc">
+                  Inside the group lobby, children preview thumbnails, listen to preset sounds, read prompts, and pick a project themselves. Once B claims A’s bridge, the system locks it temporarily.
+                </p>
+                <ul class="detail-list">
+                  <li>
+                    <strong data-i18n="walkthrough.step2Point1Title">Why schedule-aware ranking matters:</strong>
+                    <span data-i18n="walkthrough.step2Point1Body">B attends Thursday. Claiming A’s bridge means A sees the return on Saturday (2-day turnaround), whereas the newest paper-plane piece wouldn’t be viewed by its creator for 8 days.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="walkthrough.step2Point2Title">3-Account concurrency lock:</strong>
+                    <span data-i18n="walkthrough.step2Point2Body">Switch to Account C to see A’s piece marked “Temporarily Reserved” so two kids never claim the same invite. B can save drafts; expired reservations return cleanly to the lobby.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="walkthrough.step2Point3Title">Child autonomy first:</strong>
+                    <span data-i18n="walkthrough.step2Point3Body">The engine sorts candidates rather than forcing pairings—children always choose which creative prompt excites them.</span>
+                  </li>
+                </ul>
+                <div class="panel-nav-row">
+                  <button type="button" class="btn btn-text-prev" data-goto-step="1" data-i18n="walkthrough.prev">← Previous</button>
+                  <button type="button" class="btn btn-text-next" data-goto-step="3" data-i18n="walkthrough.nextTo3">Next: Inspect Layered Return &amp; Audio →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3 Panel -->
+          <div class="relay-panel" role="tabpanel" id="panel-step-3" aria-labelledby="tab-step-3" data-panel="3" hidden>
+            <div class="panel-grid">
+              <div class="panel-canvas-col">
+                <div class="artwork-card">
+                  <div class="layer-inspector" id="layer-inspector" data-mode="highlight">
+                    <img
+                      src="./assets/bridge-layer-a.jpg"
+                      alt="Layer A: Stone bridge and water drawn by Child A"
+                      width="1152"
+                      height="864"
+                      class="layer-img layer-img--base"
+                    />
+                    <img
+                      src="./assets/bridge-complete.jpg"
+                      alt="Layer B added: Cozy neighborhood shop with terracotta awning and brass doorbell"
+                      width="1152"
+                      height="864"
+                      class="layer-img layer-img--complete"
+                    />
+                    <div class="layer-dim-left" aria-hidden="true"></div>
+                    <div class="layer-highlight-box" aria-hidden="true">
+                      <span class="highlight-pin" data-i18n="walkthrough.step3PinB">Layer B Added · Corner Shop + Doorbell</span>
+                    </div>
+                    <div class="layer-a-indicator" aria-hidden="true">
+                      <span class="highlight-pin highlight-pin--a" data-i18n="walkthrough.step3PinA">Layer A Original · Bridge + Water</span>
+                    </div>
+                  </div>
+
+                  <div class="layer-controls" role="group" aria-label="Layer inspection controls">
+                    <button type="button" id="layer-mode-a" class="layer-btn" data-layer-mode="a">
+                      <span class="layer-dot layer-dot--river" aria-hidden="true"></span>
+                      <span data-i18n="walkthrough.modeLayerA">Layer A Only</span>
+                    </button>
+                    <button type="button" id="layer-mode-b" class="layer-btn is-active" data-layer-mode="highlight">
+                      <span class="layer-dot layer-dot--terracotta" aria-hidden="true"></span>
+                      <span data-i18n="walkthrough.modeHighlightB">Highlight Layer B + Bell</span>
+                    </button>
+                    <button type="button" id="layer-mode-replay" class="layer-btn layer-btn--replay" data-layer-mode="replay">
+                      <span aria-hidden="true">▶</span>
+                      <span data-i18n="walkthrough.modeReplay">Replay Full Piece</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="panel-info-col">
+                <span class="role-badge role-badge--a" data-i18n="walkthrough.step3Role">Account A Returns · Inspecting Returned Relay</span>
+                <h3 class="panel-title" data-i18n="walkthrough.step3Title">See every new stroke highlighted and replay just the new sound</h3>
+                <p class="panel-desc" data-i18n="walkthrough.step3Desc">
+                  Child B draws a cozy corner shop across the bridge, adds a brass doorbell chime, and sends it back. Because drawing and audio are stored on separate layers, Child A can inspect B’s addition in isolation or replay the full co-created piece.
+                </p>
+
+                <div class="reaction-box">
+                  <p class="reaction-label" data-i18n="walkthrough.reactionPrompt">Safe icon reactions (no open text chat in v1):</p>
+                  <div class="reaction-row" role="group" aria-label="Safe icon reactions">
+                    <button type="button" class="reaction-btn" data-reaction="sparkle">
+                      <span aria-hidden="true">✦</span>
+                      <span data-i18n="walkthrough.react1">So creative</span>
+                    </button>
+                    <button type="button" class="reaction-btn" data-reaction="sound">
+                      <span aria-hidden="true">♪</span>
+                      <span data-i18n="walkthrough.react2">Love the bell</span>
+                    </button>
+                    <button type="button" class="reaction-btn" data-reaction="warm">
+                      <span aria-hidden="true">♥</span>
+                      <span data-i18n="walkthrough.react3">Thanks!</span>
+                    </button>
+                    <button type="button" class="reaction-btn" data-reaction="stroke">
+                      <span aria-hidden="true">✎</span>
+                      <span data-i18n="walkthrough.react4">Add one stroke</span>
+                    </button>
+                  </div>
+                  <p class="reaction-feedback" id="reaction-feedback" aria-live="polite" data-i18n="walkthrough.reactIdle">
+                    Tap any icon above to simulate Child A sending a warm, zero-pressure reply.
+                  </p>
+                </div>
+
+                <div class="panel-nav-row">
+                  <button type="button" class="btn btn-text-prev" data-goto-step="2" data-i18n="walkthrough.prev">← Previous</button>
+                  <button type="button" class="btn btn-text-next" data-goto-step="4" data-i18n="walkthrough.nextTo4">Next: Test Mutual Opt-In Decision →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4 Panel -->
+          <div class="relay-panel" role="tabpanel" id="panel-step-4" aria-labelledby="tab-step-4" data-panel="4" hidden>
+            <div class="panel-grid panel-grid--optin">
+              <div class="panel-canvas-col">
+                <div class="optin-sim">
+                  <div class="optin-pair">
+                    <div class="optin-card">
+                      <span class="role-badge role-badge--a" data-i18n="walkthrough.optAName">Child A (Brook #04)</span>
+                      <p class="optin-question" data-i18n="walkthrough.optQuestion">After this first relay, would you like to create another piece with this partner?</p>
+                      <div class="optin-choices">
+                        <button type="button" id="opt-a-yes" class="opt-btn is-selected" data-child="a" data-choice="yes" aria-pressed="true" data-i18n="walkthrough.optYes">Yes, keep creating together</button>
+                        <button type="button" id="opt-a-no" class="opt-btn" data-child="a" data-choice="no" aria-pressed="false" data-i18n="walkthrough.optNo">Stop here for now</button>
+                      </div>
+                    </div>
+
+                    <div class="optin-card">
+                      <span class="role-badge role-badge--b" data-i18n="walkthrough.optBName">Child B (Tangerine #11)</span>
+                      <p class="optin-question" data-i18n="walkthrough.optQuestion">After this first relay, would you like to create another piece with this partner?</p>
+                      <div class="optin-choices">
+                        <button type="button" id="opt-b-yes" class="opt-btn is-selected" data-child="b" data-choice="yes" aria-pressed="true" data-i18n="walkthrough.optYes">Yes, keep creating together</button>
+                        <button type="button" id="opt-b-no" class="opt-btn" data-child="b" data-choice="no" aria-pressed="false" data-i18n="walkthrough.optNo">Stop here for now</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="optin-result is-unlocked" id="optin-result" aria-live="polite">
+                    <div class="optin-result-head">
+                      <span class="optin-status-tag" id="optin-status-tag" data-i18n="walkthrough.optUnlockedTag">Mutual Opt-In Confirmed</span>
+                      <h4 id="optin-result-title" data-i18n="walkthrough.optUnlockedTitle">Next shared project unlocked + subtle volunteer offline cue</h4>
+                    </div>
+                    <p id="optin-result-desc" data-i18n="walkthrough.optUnlockedDesc">
+                      Only when both Child A and Child B independently choose “Yes” does the system open their next shared canvas. When their schedules later overlap, staff receive a quiet cue to invite them to showcase their piece or share an activity table.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="panel-info-col">
+                <span class="role-badge role-badge--sage" data-i18n="walkthrough.step4Role">Full Loop · Online Spark to Offline Friendship</span>
+                <h3 class="panel-title" data-i18n="walkthrough.step4Title">Agency without awkwardness, bridging straight to real life</h3>
+                <p class="panel-desc" data-i18n="walkthrough.step4Desc">
+                  Unlike adult-assigned groups, independent double opt-in protects young children’s emotional comfort: both must agree to continue, while non-mutual endings stay quiet and dignified.
+                </p>
+                <ul class="detail-list">
+                  <li>
+                    <strong data-i18n="walkthrough.step4Point1Title">Try toggling either choice:</strong>
+                    <span data-i18n="walkthrough.step4Point1Body">Switch either child to “Stop here for now” to see how the system protects feelings without signaling rejection.</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="walkthrough.step4Point2Title">Screens are the bridge, not the destination:</strong>
+                    <span data-i18n="walkthrough.step4Point2Body">Success means two children who first met through art walk up to each other and talk or play together without an adult prompting them.</span>
+                  </li>
+                </ul>
+                <div class="panel-nav-row">
+                  <button type="button" class="btn btn-text-prev" data-goto-step="3" data-i18n="walkthrough.prev">← Previous</button>
+                  <a href="#tech-safety" class="btn btn-text-next" data-i18n="walkthrough.nextToTech">Continue to Tech &amp; Safety ↓</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Cyber-Technology & Child Safety Architecture -->
+    <section class="section section--alt" id="tech-safety">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="safety.kicker">03 · Cyber-Technology &amp; Child Safety Architecture</p>
+          <h2 class="section-title" data-i18n="safety.title">Privacy-by-design boundaries engineered for young learners</h2>
+          <p class="section-intro" data-i18n="safety.intro">
+            Built for the Cyber-Technology &amp; Security category, NextTurn Studio embeds group-level access control, concurrency integrity, and schedule privacy into its core system architecture.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="paper-card pillar-card reveal">
+            <div class="pillar-icon pillar-icon--river" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+                <circle cx="9" cy="9" r="3.5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="19" cy="19" r="3.5" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12.5 9h3.5a3 3 0 0 1 3 3v3.5M15.5 19H12a3 3 0 0 1-3-3v-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="safety.pillar1Title">Schedule- &amp; Interest-Aware Recommender</h3>
+            <p class="card-body" data-i18n="safety.pillar1Body">
+              Filters strictly to open pieces within the child’s assigned group, then ranks candidates by self-selected interests and predicted return-time alignment so relays complete quickly across staggered days.
+            </p>
           </article>
-          <article class="card">
-            <h3>[Member 2]</h3>
-            <p class="role">Product &amp; Strategy</p>
-            <p>Short bio highlighting business, UX, or research strengths.</p>
+
+          <article class="paper-card pillar-card reveal">
+            <div class="pillar-icon pillar-icon--terracotta" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+                <path d="M14 5 24 10.5 14 16 4 10.5 14 5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M4 15.5 14 21l10-5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M4 20 14 25.5 24 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="safety.pillar2Title">Layered Versioning &amp; Checkout Locking</h3>
+            <p class="card-body" data-i18n="safety.pillar2Body">
+              Artwork and preset audio save on distinct layers for visual diffing and isolated replay. Temporary checkout locks prevent conflicting edits while supporting saved drafts, timeout release, and immutable originals.
+            </p>
           </article>
-          <article class="card">
-            <h3>[Coach Name]</h3>
-            <p class="role">Team Coach</p>
-            <p>Adult mentor guiding technical and entrepreneurial milestones.</p>
+
+          <article class="paper-card pillar-card reveal">
+            <div class="pillar-icon pillar-icon--sage" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+                <path d="M14 4 23 7.5V14c0 5.2-3.7 8.8-9 10.5C8.7 22.8 5 19.2 5 14V7.5L14 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="m10.5 14.2 2.3 2.3 4.8-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card-title" data-i18n="safety.pillar3Title">Minimal-Exposure Safe Sandbox</h3>
+            <p class="card-body" data-i18n="safety.pillar3Body">
+              Organizations manage groups and pseudonymous codenames with strict group-scoped visibility. First-release interactions stay within artwork, task cards, preset audio, and icon reactions—zero open chat and zero leaked schedules.
+            </p>
           </article>
         </div>
-      </section>
-    </main>
 
-    <footer class="footer container">
-      <p>Conrad Challenge China 2026–27 · Cyber-Technology &amp; Security · Contact: [team@example.com]</p>
-    </footer>
+        <!-- Access Control & Data Boundary Table -->
+        <div class="boundary-panel reveal">
+          <div class="boundary-head">
+            <h3 data-i18n="safety.tableTitle">Access Control Boundary: Child View vs. Organization Staff View</h3>
+            <p data-i18n="safety.tableSub">Keeping attendance logistics and group governance on the staff side while keeping the child interface calm and safe.</p>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="safety.colDimension">System Layer</th>
+                  <th scope="col" data-i18n="safety.colChild">Child Client (Lobby &amp; Studio)</th>
+                  <th scope="col" data-i18n="safety.colStaff">Organization &amp; Volunteer Portal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" data-i18n="safety.row1Dim">Identity &amp; Accounts</th>
+                  <td data-i18n="safety.row1Child">Pseudonymous group codenames only; real names and contact details never shown</td>
+                  <td data-i18n="safety.row1Staff">Creates center groups, assigns codenames, and tracks parent/guardian consent records</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="safety.row2Dim">Visibility Scope</th>
+                  <td data-i18n="safety.row2Child">Strictly limited to open artwork cards inside the child’s assigned community group</td>
+                  <td data-i18n="safety.row2Staff">Enforces group-level permissions and monitors active locks or timed-out releases</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="safety.row3Dim">Attendance Schedules</th>
+                  <td data-i18n="safety.row3Child">Completely hidden—children never see when another peer is scheduled to visit</td>
+                  <td data-i18n="safety.row3Staff">Maintains visit schedules used solely by the matching ranker and offline table facilitation</td>
+                </tr>
+                <tr>
+                  <th scope="row" data-i18n="safety.row4Dim">Communication Surface</th>
+                  <td data-i18n="safety.row4Child">Drawing layers + preset sound library + prompt cards + icon reactions (no free-text chat)</td>
+                  <td data-i18n="safety.row4Staff">Receives quiet offline pairing cues only after both children mutually opt in</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <script type="module" src="/src/main.ts"></script>
-  </body>
+    <!-- Section 4: Differentiation & Research References -->
+    <section class="section" id="comparison">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="compare.kicker">04 · Differentiation &amp; Research Grounding</p>
+          <h2 class="section-title" data-i18n="compare.title">How NextTurn Studio complements and goes beyond existing alternatives</h2>
+          <p class="section-intro" data-i18n="compare.intro">
+            Scratch proved the joy of remixing, while Seesaw and DrawnTogether enable classroom sharing and multi-session drawing. NextTurn Studio embeds layered relays directly inside a community center’s staggered workflow to spark real-world peer friendships.
+          </p>
+        </div>
+
+        <div class="table-scroll reveal">
+          <table class="data-table compare-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="compare.colTool">Alternative / Product</th>
+                <th scope="col" data-i18n="compare.colAsync">Staggered Schedule Match</th>
+                <th scope="col" data-i18n="compare.colLayer">Layered Diff &amp; Audio</th>
+                <th scope="col" data-i18n="compare.colOptIn">Mutual Opt-In Flow</th>
+                <th scope="col" data-i18n="compare.colOffline">Offline Center Bridge</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-i18n="compare.row1Name">Manual Staff Pairing</th>
+                <td data-i18n="compare.row1C1">Requires same-day overlap</td>
+                <td data-i18n="compare.row1C2">No digital continuity</td>
+                <td data-i18n="compare.row1C3">Can feel forced for kids</td>
+                <td data-i18n="compare.row1C4">High, but breaks across days</td>
+              </tr>
+              <tr>
+                <th scope="row">Seesaw</th>
+                <td data-i18n="compare.row2C1">Portfolio sharing focus</td>
+                <td data-i18n="compare.row2C2">Mostly solo uploads</td>
+                <td data-i18n="compare.row2C3">No mutual sequel flow</td>
+                <td data-i18n="compare.row2C4">Classroom-home reporting</td>
+              </tr>
+              <tr>
+                <th scope="row">DrawnTogether</th>
+                <td data-i18n="compare.row3C1">Combines async drawings</td>
+                <td data-i18n="compare.row3C2">Merged visual, no audio layer</td>
+                <td data-i18n="compare.row3C3">Unstructured social loop</td>
+                <td data-i18n="compare.row3C4">Disconnected from attendance</td>
+              </tr>
+              <tr>
+                <th scope="row">Scratch Remix</th>
+                <td data-i18n="compare.row4C1">Open web, no schedules</td>
+                <td data-i18n="compare.row4C2">Full project fork/remix</td>
+                <td data-i18n="compare.row4C3">No 1-to-1 mutual continuation</td>
+                <td data-i18n="compare.row4C4">Purely online community</td>
+              </tr>
+              <tr class="row-highlight">
+                <th scope="row">NextTurn Studio</th>
+                <td data-i18n="compare.row5C1">Group-scoped interest &amp; return-time ranker</td>
+                <td data-i18n="compare.row5C2">Visual highlight + isolated audio + lock</td>
+                <td data-i18n="compare.row5C3">Private double opt-in</td>
+                <td data-i18n="compare.row5C4">Volunteer cues for shared offline sessions</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="references-strip reveal">
+          <span class="references-label" data-i18n="compare.refLabel">Cited Guides &amp; Research</span>
+          <div class="references-links">
+            <a
+              href="https://resources.scratch.mit.edu/www/guides/en/scratch-community-guide.pdf#page=2"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ref-link"
+            >
+              <span data-i18n="compare.ref1">Scratch Community Guide (Remix Collaboration Reference)</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://doi.org/10.1371/journal.pone.0255097"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ref-link"
+            >
+              <span data-i18n="compare.ref2">Classroom Proximity &amp; Children’s Friendship Experiment (PLOS ONE, 2021)</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Validation Plan & Sustainable Business Model -->
+    <section class="section section--alt" id="validation">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="validation.kicker">05 · Validation Roadmap, Ethics &amp; Business Model</p>
+          <h2 class="section-title" data-i18n="validation.title">Starting with a three-account demo, validating responsibly in the community</h2>
+          <p class="section-intro" data-i18n="validation.intro">
+            We follow an honest, staged validation path: adult volunteer dry-runs first, then a guardian-consented single-group pilot with a Shanghai community center through Stepping Stones, alongside a sustainable cross-subsidy revenue model.
+          </p>
+        </div>
+
+        <div class="validation-layout">
+          <div class="validation-col">
+            <h3 class="sub-heading" data-i18n="validation.roadmapHeading">Three-Stage Validation Plan</h3>
+            <ol class="phase-list">
+              <li class="phase-item reveal">
+                <span class="phase-badge" data-i18n="validation.p1Tag">Phase 1 · Preliminary Demo</span>
+                <h4 data-i18n="validation.p1Title">Single-Device Three-Account Prototype Verification</h4>
+                <p data-i18n="validation.p1Body">
+                  Demonstrate Accounts A, B, and C on one computer: A publishes, B claims while C sees the temporary reservation lock, B returns a new layer for A’s isolated audio/visual replay, and independent A/B opt-ins unlock the next shared piece.
+                </p>
+              </li>
+
+              <li class="phase-item reveal">
+                <span class="phase-badge" data-i18n="validation.p2Tag">Phase 2 · Controlled Metrics</span>
+                <h4 data-i18n="validation.p2Title">Testing Recommendation Lift &amp; Peer Interaction</h4>
+                <p data-i18n="validation.p2Body">
+                  Compare chronological sorting versus interest + return-time ranking on the same pool of pieces (measuring selection time and return completion rate). Track mutual continuation rate and unprompted offline greeting, conversation, or play when pairs overlap.
+                </p>
+              </li>
+
+              <li class="phase-item reveal">
+                <span class="phase-badge" data-i18n="validation.p3Tag">Phase 3 · Ethical Community Pilot</span>
+                <h4 data-i18n="validation.p3Title">Volunteer Walkthrough &amp; Consented Center Trial</h4>
+                <p data-i18n="validation.p3Body">
+                  Run the full loop with team members and adult volunteers before partnering with a Shanghai community center for one after-school group trial—strictly under center oversight, guardian consent, voluntary child participation, and minimal aggregated logging.
+                </p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="validation-col">
+            <h3 class="sub-heading" data-i18n="validation.modelHeading">Users, Cost Drivers &amp; Cross-Subsidy Model</h3>
+            <div class="model-stack">
+              <article class="paper-card model-card reveal">
+                <h4 data-i18n="validation.m1Title">Zero-Hardware Delivery on Existing Center Devices</h4>
+                <p data-i18n="validation.m1Body">
+                  Children are direct users and volunteers guide group setup and handoffs. Version 1 runs in standard web browsers on devices centers already own.
+                </p>
+              </article>
+
+              <article class="paper-card model-card reveal">
+                <h4 data-i18n="validation.m2Title">Annual Site/Class Fee + Nonprofit Cross-Subsidy</h4>
+                <p data-i18n="validation.m2Body">
+                  We will test an annual per-site or per-class software subscription (including onboarding and support) with after-school programs, camps, and children’s museums. Operating surplus—alongside donations and community partners—helps subsidize free access for nonprofit centers.
+                </p>
+              </article>
+
+              <article class="paper-card model-card reveal">
+                <h4 data-i18n="validation.m3Title">Transparent Ongoing Cost Structure</h4>
+                <ul class="compact-list">
+                  <li data-i18n="validation.cost1">Obtaining and documenting parent or legal guardian consent</li>
+                  <li data-i18n="validation.cost2">Web hosting, layered artwork storage, and ongoing maintenance</li>
+                  <li data-i18n="validation.cost3">Helping staff set up groups and onboard volunteers smoothly</li>
+                  <li data-i18n="validation.cost4">Creating or licensing child-friendly preset sound effects</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Conrad Activation Stage — Full Lean Canvas Explorer -->
+    <section class="section" id="lean-canvas">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <p class="section-kicker" data-i18n="canvas.kicker">06 · Conrad Challenge Activation Stage</p>
+            <h2 class="section-title" data-i18n="canvas.title">Lean Canvas Explorer (Q1–Q12)</h2>
+            <p class="section-intro" data-i18n="canvas.intro">
+              Every Activation Stage Lean Canvas answer in one scannable reference for judges—covering problem, security-conscious solution, pilot channels, metrics, and sustainability.
+            </p>
+          </div>
+
+          <div class="canvas-filter" role="group" aria-label="Filter Lean Canvas cards">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="canvas.filterAll">All 12 Blocks</button>
+            <button type="button" class="filter-btn" data-filter="core" aria-pressed="false" data-i18n="canvas.filterCore">Problem &amp; Solution</button>
+            <button type="button" class="filter-btn" data-filter="market" aria-pressed="false" data-i18n="canvas.filterMarket">Market &amp; Edge</button>
+            <button type="button" class="filter-btn" data-filter="ops" aria-pressed="false" data-i18n="canvas.filterOps">Metrics &amp; Model</button>
+          </div>
+        </div>
+
+        <div class="canvas-grid" id="canvas-grid"></div>
+
+        <div class="canvas-footnote reveal">
+          <strong data-i18n="canvas.addInfoLabel">Additional Information:</strong>
+          <span data-i18n="canvas.addInfoText">
+            In our planned three-account demo, a third child sees that a project is taken while another child edits it. When the project comes back, the creator can see what changed and replay just the new layer.
+          </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">NextTurn Studio <span class="working-title" data-i18n="footer.workingTitle">(Working Title)</span></p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Start with art. Build a new relationship.</p>
+        <p class="footer-meta" data-i18n="footer.meta">Conrad Challenge China 2026–27 · Cyber-Technology &amp; Security Category</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#problem" data-i18n="nav.problem">Problem</a>
+        <a href="#how-it-works" data-i18n="nav.walkthrough">Relay Demo</a>
+        <a href="#tech-safety" data-i18n="nav.safety">Tech &amp; Safety</a>
+        <a href="#validation" data-i18n="nav.validation">Validation &amp; Model</a>
+        <a href="#lean-canvas" data-i18n="nav.canvas">Lean Canvas</a>
+      </div>
+
+      <div class="footer-right">
+        <a
+          href="https://github.com/Eason0914/conrad-cyber-2026"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="repo-link"
+        >
+          GitHub · conrad-cyber-2026 ↗
+        </a>
+        <p class="footer-note" data-i18n="footer.note">
+          Peer relationship innovation for migrant children in Shanghai community centers · Privacy by design.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
 </html>
